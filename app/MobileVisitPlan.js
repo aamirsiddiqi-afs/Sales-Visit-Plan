@@ -1,3 +1,7 @@
+git add vercel.json
+git commit -m "Fix Vercel config"
+git push origin main
+
 import { useState } from "react";
 
 const SWINGS = [
